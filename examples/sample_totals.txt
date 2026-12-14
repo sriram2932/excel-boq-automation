@@ -1,0 +1,16 @@
+Proposed 4-storey residential block, 48 units (sample)
+
+Preliminaries                            SGD     338,656.00
+Substructure                             SGD     410,074.90
+Concrete works                           SGD     515,731.28
+Masonry and walls                        SGD     326,849.62
+Finishes                                 SGD     474,173.64
+Services                                 SGD   1,417,920.00
+Subtotal                                 SGD   3,483,405.44
+Contingency 5%                           SGD     174,170.27
+Total before GST                         SGD   3,657,575.71
+GST 9%                                   SGD     329,181.81
+Grand total                              SGD   3,986,757.52
+
+Three million nine hundred eighty-six thousand seven hundred fifty-seven Singapore dollars and fifty-two cents only.
+One item (5.06, kitchen cabinets) is unpriced and not in these totals.
