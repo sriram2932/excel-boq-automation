@@ -1,0 +1,31 @@
+trade,ref,description,unit,quantity,rate
+Preliminaries,1.01,Site establishment and temporary facilities,item,1,68500.00
+Preliminaries,1.02,Temporary hoarding and site fencing,m,118,142.00
+Preliminaries,1.03,Site supervision and project management,month,18,12500.00
+Preliminaries,1.04,Temporary water and electricity supply,item,1,28400.00
+Substructure,2.01,Bulk excavation and disposal off site,m3,972,38.50
+Substructure,2.02,Bored piles 600 mm diameter including reinforcement,m,1440,196.75
+Substructure,2.03,Pile caps grade 32 concrete,m3,96.40,212.00
+Substructure,2.04,Ground beams grade 32 concrete,m3,58.20,205.50
+Substructure,2.05,Reinforcement in substructure,t,31.60,1480.00
+Substructure,2.06,Backfilling and compaction with approved material,m3,410,24.80
+Concrete works,3.01,Grade 32 concrete in columns,m3,62.21,198.00
+Concrete works,3.02,Grade 32 concrete in suspended slabs,m3,583.20,168.50
+Concrete works,3.03,Grade 32 concrete in beams,m3,148.75,182.00
+Concrete works,3.04,Reinforcement in superstructure,t,96.40,1425.00
+Concrete works,3.05,Formwork to slab soffits and beam sides,m2,4210,46.20
+Concrete works,3.06,Precast staircase flights including installation,no,12,3850.00
+Masonry and walls,4.01,External block walls 150 mm thick,m2,1056.80,88.40
+Masonry and walls,4.02,Internal block walls 100 mm thick,m2,1890,64.75
+Masonry and walls,4.03,Plastering to internal walls,m2,3780,18.90
+Masonry and walls,4.04,Waterproofing to bathrooms and roof,m2,1215,32.60
+Finishes,5.01,Ceramic floor tiles 600 x 600 mm including bedding,m2,1512,87.72
+Finishes,5.02,Wall tiles to bathrooms,m2,864,79.50
+Finishes,5.03,Emulsion paint to walls and ceilings,m2,6420,11.85
+Finishes,5.04,Timber doors including ironmongery,no,96,685.00
+Finishes,5.05,Aluminium windows including glazing,m2,412,318.00
+Finishes,5.06,Kitchen cabinets and worktop per unit,no,48,
+Services,6.01,Electrical installation per unit,no,48,8920.00
+Services,6.02,Plumbing and sanitary installation per unit,no,48,7640.00
+Services,6.03,Air conditioning installation per unit,no,48,5980.00
+Services,6.04,Passenger lift 8 person 4 stops including shaft works,no,2,168000.00
